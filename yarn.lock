@@ -172,15 +172,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/common@npm:^12.0.0":
-  version: 12.2.15
-  resolution: "@angular/common@npm:12.2.15"
+"@angular/common@npm:^19.2.16":
+  version: 19.2.16
+  resolution: "@angular/common@npm:19.2.16"
   dependencies:
-    tslib: ^2.2.0
+    tslib: ^2.3.0
   peerDependencies:
-    "@angular/core": 12.2.15
-    rxjs: ^6.5.3 || ^7.0.0
-  checksum: 01c7b271ffc8e567516c2cdef8c81f7f2345cd7414cc64ab78c2df773799d3b8a27f7c22852b7404c22f2d1eb524b70f6df12d6218a7c7d840228b5036c9ae93
+    "@angular/core": 19.2.16
+    rxjs: ^6.5.3 || ^7.4.0
+  checksum: 67d46fb029706b4e1a1a7403e8e30dd75a6763bd6119b00ba2f2bf19046a420f7d8f4a1528980f4f111bcaf297072a90e2573c00e41f80f1832aedbab844fce2
   languageName: node
   linkType: hard
 
@@ -5776,7 +5776,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "angular@workspace:examples/angular"
   dependencies:
-    "@angular/common": ^12.0.0
+    "@angular/common": ^19.2.16
     "@angular/compiler": ^12.0.0
     "@angular/core": ^12.0.0
     "@angular/forms": ^12.0.0
@@ -20815,6 +20815,13 @@ react-native@0.64.0:
   version: 2.3.1
   resolution: "tslib@npm:2.3.1"
   checksum: 5ae2f209c5127bad284974c78916f02c72082615f65889a7ed0c7ca6d5f935c30338a0ee7310e1d9652dabc7b7507fd2905035487446d09d45fc1f19de71cf05
+  languageName: node
+  linkType: hard
+
+"tslib@npm:^2.3.0":
+  version: 2.8.1
+  resolution: "tslib@npm:2.8.1"
+  checksum: ef0701834dd5925397c96dad84d7f091044b3b80ee90dd8dc04ec36c7fb4a603c710858c8dc478e56bacef64347607278d34f185191e22e94a886210a2591be6
   languageName: node
   linkType: hard
 
